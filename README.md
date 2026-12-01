@@ -3,7 +3,7 @@
 <h1 align="center">BrightSide Streams MCP server</h1>
 
 <p align="center"><b>Edit your podcast from your own AI.</b><br>
-Connect Claude, Codex, Cursor or any app that speaks MCP to BrightSide Streams, the video recorder and editor for podcasters, and let your AI make the clips, captions and edits for you.</p>
+Connect Claude, ChatGPT, Codex, Cursor or any app that speaks MCP to BrightSide Streams, the video recorder and editor for podcasters, and let your AI make the clips, captions and edits for you.</p>
 
 <p align="center"><a href="https://brightsidestreams.com">Website</a> · <a href="https://brightsidestreams.com/connect">Connect your AI</a> · <a href="https://brightsidestreams.com/pricing">Pricing</a></p>
 
@@ -29,6 +29,8 @@ The server is hosted. There is nothing to install.
 - **Sign-in:** OAuth 2.1 with your BrightSide Streams account (the first connection opens a sign-in page)
 
 **Claude:** find BrightSide Streams in the Claude connector directory, or add a custom connector with the URL above.
+
+**ChatGPT:** add BrightSide Streams as a plugin or custom connector with the URL above, then sign in.
 
 **Codex, Cursor and other MCP apps:** add a remote MCP server with the URL above. Step-by-step guides: <https://brightsidestreams.com/connect>
 
