@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brightside-streams": {
+      "type": "http",
+      "url": "https://brightsidestreams.com/mcp"
+    }
+  }
+}
