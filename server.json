@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.brightsidestreams/brightside-streams",
+  "title": "BrightSide Streams",
+  "description": "Edit your podcast from your AI: clips, captions, edits and posting in BrightSide Streams.",
+  "version": "1.0.0",
+  "websiteUrl": "https://brightsidestreams.com",
+  "repository": { "url": "https://github.com/brightsidestreams/brightside-streams-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://brightsidestreams.com/mcp" } ]
+}
